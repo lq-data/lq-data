@@ -1,4 +1,4 @@
-# Hi, I'm LQ
+# Hi, I'm LeoQu
 
 Bioinformatics and biomedical data portfolio. I am currently studying MSc Bioinformatics and Systems Biology at The University of Manchester, with a background in biomedical and molecular biology, cardiovascular research and computational biology.
 
